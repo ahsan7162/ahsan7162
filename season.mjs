@@ -42,5 +42,5 @@ for (let d = new Date(first); d.getUTCFullYear() === year; d.setUTCDate(d.getUTC
   cells += `<rect x="${x}" y="${y}" width="${SIZE}" height="${SIZE}" rx="3" fill="${RAMP[level]}"/>`;
 }
 const total = accounts.reduce((sum, a) => sum + a.total, 0);
-writeFileSync(new URL('assets/season.svg', import.meta.url), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" role="img" aria-label="${total} contributions in ${year}"><rect width="1200" height="250" rx="16" fill="#0b0b0c"/><g fill="#a3a39c" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18">${labels}</g>${cells}</svg>\n`);
+writeFileSync(new URL('assets/season.svg', import.meta.url), `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-label="${total} contributions in ${year}"><rect width="1200" height="250" rx="16" fill="#0b0b0c"/><g fill="#a3a39c" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18">${labels}</g>${cells}</svg>\n`);
 console.log({ year, total, ...Object.fromEntries(LOGINS.map((l, i) => [l, accounts[i].total])), busiest });
