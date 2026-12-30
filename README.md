@@ -11,16 +11,16 @@ I'm a developer from Karachi. I like finding out why things are slow, building t
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="assets/help-slow.svg" width="72" alt=""><br><b>Your app is slow</b><br>I'll measure it, find the real reason and fix that.</td>
-    <td width="50%" valign="top"><img src="assets/help-agent.svg" width="72" alt=""><br><b>You want an AI agent</b><br>One that uses your tools and gets work done, not another chat box.</td>
+    <td width="50%" valign="top"><img src="assets/help-slow.svg" width="72" alt="Stopwatch"><br><b>Your app is slow</b><br>I'll measure it, find the real reason and fix that.</td>
+    <td width="50%" valign="top"><img src="assets/help-agent.svg" width="72" alt="Robot"><br><b>You want an AI agent</b><br>One that uses your tools and gets work done, not another chat box.</td>
   </tr>
   <tr>
-    <td valign="top"><img src="assets/help-interface.svg" width="72" alt=""><br><b>You need a front end</b><br>React and TypeScript, from one small dashboard to a whole editor.</td>
-    <td valign="top"><img src="assets/help-data.svg" width="72" alt=""><br><b>Your data has to be right</b><br>APIs and databases that hold up when everyone clicks at once.</td>
+    <td valign="top"><img src="assets/help-interface.svg" width="72" alt="Code brackets"><br><b>You need a front end</b><br>React and TypeScript, from one small dashboard to a whole editor.</td>
+    <td valign="top"><img src="assets/help-data.svg" width="72" alt="Database"><br><b>Your data has to be right</b><br>APIs and databases that hold up when everyone clicks at once.</td>
   </tr>
   <tr>
-    <td valign="top"><img src="assets/help-connect.svg" width="72" alt=""><br><b>Your tools don't talk</b><br>I'll introduce them. OAuth, MCP and event queues are good icebreakers.</td>
-    <td valign="top"><img src="assets/help-upgrade.svg" width="72" alt=""><br><b>Your code is getting old</b><br>I've moved old desktop and React apps to new versions without breaking them.</td>
+    <td valign="top"><img src="assets/help-connect.svg" width="72" alt="Two plugs connecting"><br><b>Your tools don't talk</b><br>I'll introduce them. OAuth, MCP and event queues are good icebreakers.</td>
+    <td valign="top"><img src="assets/help-upgrade.svg" width="72" alt="Window with an upward arrow"><br><b>Your code is getting old</b><br>I've moved old desktop and React apps to new versions without breaking them.</td>
   </tr>
 </table>
 
@@ -38,9 +38,9 @@ That's 4+ years of shipping, from desktop screens to the platforms AI agents run
 
 <table>
   <tr>
-    <td width="33%" valign="top"><img src="assets/up-roles.svg" width="56" alt=""><br><b>Work</b><br>Full stack or AI roles.</td>
-    <td width="33%" valign="top"><img src="assets/up-oss.svg" width="56" alt=""><br><b>Open source</b><br>Mostly tools for coding agents.</td>
-    <td width="33%" valign="top"><img src="assets/up-chat.svg" width="56" alt=""><br><b>A chat</b><br>An idea, or a bug that makes no sense.</td>
+    <td width="290" valign="top"><img src="assets/up-roles.svg" width="56" alt="Briefcase"><br><b>Work</b><br>Full stack or AI roles.</td>
+    <td width="290" valign="top"><img src="assets/up-oss.svg" width="56" alt="Git branch"><br><b>Open source</b><br>Mostly tools for coding agents.</td>
+    <td width="290" valign="top"><img src="assets/up-chat.svg" width="56" alt="Chat bubble"><br><b>A chat</b><br>An idea, or a bug that makes no sense.</td>
   </tr>
 </table>
 
