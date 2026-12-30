@@ -1,12 +1,12 @@
-// Draws one year of contributions from both of my GitHub accounts as assets/season.svg.
+// Draws one year of contributions from several GitHub accounts as assets/season.svg.
 // Reads the public profile pages only: no token, and no repository names.
-//   node season.mjs 2026
+//   node season.mjs 2026 login another-login
 import { writeFileSync } from 'node:fs';
 
-const LOGINS = ['MuhammadAhsan-Careem', 'ahsan7162'];
+const [year, ...LOGINS] = [Number(process.argv[2]), ...process.argv.slice(3)];
+if (!year || !LOGINS.length) throw new Error('usage: node season.mjs <year> <login> [login...]');
 const RAMP = ['#1c1c20', '#54121c', '#8c1826', '#c91f32', '#ff2438'];
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const year = Number(process.argv[2] ?? new Date().getFullYear());
 
 /** Counts by date, checked against the total GitHub prints above the graph. */
 async function days(login) {
