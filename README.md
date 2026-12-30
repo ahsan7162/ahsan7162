@@ -57,6 +57,13 @@ Plugins for [bb](https://getbb.app), an IDE for coding agents. Click a picture t
 
 Also: [Threads Manager](https://github.com/ahsan7162/bb-plugin-threads-manager), a sidebar that shows what every agent thread is doing, and [the source of my F1-themed portfolio](https://github.com/ahsan7162/portfolio-f1).
 
+## Stack
+
+- **Languages:** TypeScript, Go, Python, C#
+- **Front end and back end:** React, Next.js, Node.js, FastAPI, Gin, .NET
+- **AI:** LangChain, LangGraph, RAG pipelines, OpenAI, Anthropic, Llama
+- **Data and cloud:** PostgreSQL, SQL Server, DynamoDB, Kafka, OpenSearch, AWS, Azure
+
 ## 2026, both accounts
 
 <img src="assets/season.svg" width="100%" alt="Contribution calendar for 2026, combining my work and personal accounts">
