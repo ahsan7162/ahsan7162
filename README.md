@@ -44,7 +44,7 @@ That's 4+ years of shipping, from desktop screens to the platforms AI agents run
   <img src="assets/fun.svg" width="100%" alt="Gaming, F1, Barcelona, padel and cricket">
 </picture>
 
-I'm gaming, shouting at a Barça match, or up for a race weekend. When I do go outside, it's padel or cricket.
+Usually gaming, watching Barça, or losing a whole weekend to F1. When I do go outside, it's padel or cricket.
 
 ## What I'm up for
 
