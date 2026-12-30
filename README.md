@@ -32,7 +32,10 @@ That's 4+ years of shipping, from desktop screens to the platforms AI agents run
 
 ## What I reach for
 
-<img src="assets/tools.svg" width="100%" alt="React, TypeScript, Next.js, Node.js, three.js, Tailwind, Go, Python, .NET, FastAPI, Gin, MCP, Postgres, Kafka, OpenSearch, LangChain, Hugging Face and Claude">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/tools-small.svg">
+  <img src="assets/tools.svg" width="100%" alt="Languages: TypeScript, JavaScript, Go, Python, C#, Java, Kotlin, SQL. Front end: React, Next.js, HTML, CSS, Sass, Tailwind, Vite, TanStack, React Router, Ant Design, Radix UI, GSAP, three.js, D3, Tiptap, i18next, Micro frontends, WPF. Back end: .NET, Gin, FastAPI, Node.js, Spring Boot, Express, Hono, OpenAPI, JWT + OAuth, Pydantic, SQLAlchemy. AI and agents: Claude, OpenAI, Gemini, Llama, Hugging Face, LangChain, LangGraph, LlamaIndex, MCP, RAG, Jinja. Data: PostgreSQL, MySQL, SQL Server, DynamoDB, SQLite, OpenSearch, Kafka. Cloud and CI: AWS, S3 + CloudFront, Azure, Azure DevOps, Docker, Terraform, GitHub Actions, Vercel. Testing: Vitest, Testing Library, pytest, Cucumber, Biome, ESLint. Data science: Pandas, Matplotlib, Jupyter, Scrapy, Beautiful Soup. Every day: Git, GitHub, Claude Code, Jira, Slack. Side quests: Solidity, Ethereum, Solana, IPFS, C++, C, PHP, Bootstrap, jQuery.">
+</picture>
 
 ## What I'm up for
 
