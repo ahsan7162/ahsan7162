@@ -19,7 +19,7 @@ I'm a developer from Karachi. I like finding out why things are slow, building t
     <td valign="top"><img src="assets/help-data.svg" width="72" alt="Database"><br><b>Your data has to be right</b><br>APIs and databases that hold up when everyone clicks at once.</td>
   </tr>
   <tr>
-    <td valign="top"><img src="assets/help-connect.svg" width="72" alt="Two computers talking"><br><b>Your tools don't talk</b><br>I'll introduce them. OAuth, MCP and event queues are good icebreakers.</td>
+    <td valign="top"><img src="assets/help-connect.svg" width="72" alt="Two plugs connecting"><br><b>Your tools don't talk</b><br>I'll introduce them. OAuth, MCP and event queues are good icebreakers.</td>
     <td valign="top"><img src="assets/help-upgrade.svg" width="72" alt="Window with an upward arrow"><br><b>Your code is getting old</b><br>I've moved old desktop and React apps to new versions without breaking them.</td>
   </tr>
 </table>
