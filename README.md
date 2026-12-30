@@ -37,6 +37,15 @@ That's 4+ years of shipping, from desktop screens to the platforms AI agents run
   <img src="assets/tools.svg" width="100%" alt="Languages: TypeScript, JavaScript, Go, Python, C#, Java, Kotlin, SQL. Front end: React, Next.js, HTML, CSS, Sass, Tailwind, Vite, TanStack, React Router, Ant Design, Radix UI, GSAP, three.js, D3, Tiptap, i18next, Micro frontends, WPF. Back end: .NET, Gin, FastAPI, Node.js, Spring Boot, Express, Hono, OpenAPI, JWT + OAuth, Pydantic, SQLAlchemy. AI and agents: Claude, OpenAI, Gemini, Llama, Hugging Face, LangChain, LangGraph, LlamaIndex, MCP, RAG, Jinja. Data: PostgreSQL, MySQL, SQL Server, DynamoDB, SQLite, OpenSearch, Kafka. Cloud and CI: AWS, S3 + CloudFront, Azure, Azure DevOps, Docker, Terraform, GitHub Actions, Vercel. Testing: Vitest, Testing Library, pytest, Cucumber, Biome, ESLint. Data science: Pandas, Matplotlib, Jupyter, Scrapy, Beautiful Soup. Every day: Git, GitHub, Claude Code, Jira, Slack. Side quests: Solidity, Ethereum, Solana, IPFS, C++, C, PHP, Bootstrap, jQuery.">
 </picture>
 
+## When I'm not coding
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/fun-small.svg">
+  <img src="assets/fun.svg" width="100%" alt="Gaming, F1, Barcelona, padel and cricket">
+</picture>
+
+I'm gaming, shouting at a Barça match, or up for a race weekend. When I do go outside, it's padel or cricket.
+
 ## What I'm up for
 
 <table>
