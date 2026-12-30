@@ -2,7 +2,7 @@
 
 I build complete products: React front ends, Go, Python and .NET back ends, and the AI agents that run on them. When something is slow, I measure it first, then fix the real cause.
 
-4+ years in production. Third of 2,520 teams in a global weather-forecasting challenge.
+4+ years in production. Third of 2,520 teams in a global cloud challenge, with a weather-forecasting solution.
 
 **[Portfolio](https://muhammad-ahsan-dev.vercel.app/)** · **[Live demos](https://muhammad-ahsan-dev.vercel.app/products)** · **[CV](https://muhammad-ahsan-dev.vercel.app/Muhammad-Ahsan-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/ahsan-imran-/)** · **[Email](mailto:imranahsan716@gmail.com)**
 
@@ -12,7 +12,7 @@ I build complete products: React front ends, Go, Python and .NET back ends, and 
 
 <img src="assets/timing.svg" width="100%" alt="Before and after times. Document load: 250 seconds to 30 seconds. Field checks: 30 seconds to 100 milliseconds. Database operation: 2 minutes to 30 seconds. Building an AI agent: 2 to 3 days to 10 minutes.">
 
-Real before and after times from production. The fixes were database indexes, fewer round trips and cutting work nobody needed.
+Before and after times from production. The first three came from better indexing and data access, and from cutting work nobody needed. The last came from building a self-service platform.
 
 ### Build AI agents and the platforms under them
 
