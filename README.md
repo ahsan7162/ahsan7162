@@ -1,52 +1,70 @@
-![Black Modern Minimal Corporate Personal Profile LinkedIn Banner](https://user-images.githubusercontent.com/60193296/182192503-e112b77e-a527-4f2f-9bcb-c1c36f3b72f5.png)
+<a href="https://muhammad-ahsan-dev.vercel.app/"><img src="assets/banner.svg" width="100%" alt="Muhammad Ahsan, Full Stack / AI Developer"></a>
 
-<h1 align='center'> Hi there👋 I'm Ahsan Imran </h1>
-<p align='center'>Full Stack Developer :computer: / Backend Software Engineer </p>
-<p align='center'><a href="https://www.linkedin.com/in/ahsan-imran-/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white"></img></a></p>
+I'm a software engineer at Careem, based in Karachi. I build React front ends, Go, Python and .NET back ends, and tools for AI agents. I start by measuring: find the slowest part, fix it, ship it.
 
-## About me
-Hey there! I'm Ahsan, a passionate Software Developer who thrives on crafting high-quality, scalable digital solutions. I specialize in building efficient, high-performance web applications, seamlessly integrating frontend and backend technologies.
+**[Portfolio](https://muhammad-ahsan-dev.vercel.app/)** · **[Products](https://muhammad-ahsan-dev.vercel.app/products)** · **[CV](https://muhammad-ahsan-dev.vercel.app/Muhammad-Ahsan-CV.pdf)** · **[LinkedIn](https://www.linkedin.com/in/ahsan-imran-/)** · **[Email](mailto:imranahsan716@gmail.com)**
 
-I have expertise in React.js for building modern user interfaces and FastAPI, Node.js, C#, .NET, and Python for developing robust backend systems. My experience extends to MSSQL and PostgreSQL, where I design and optimize databases for performance and scalability. Additionally, I focus on architecting scalable, optimized systems that ensure long-term efficiency, maintainability, and reliability.
+## At Careem
 
-📩 Let's Connect!
-I'm always open to collaborating, discussing innovative ideas, and exploring new opportunities. Feel free to reach out!
+The code is private, so here are the results.
 
-## Technical Skills
-Programming Languages: [![My Skills](https://skillicons.dev/icons?i=cs,py,js,html,css)](https://skillicons.dev)
+- **SuperAgent**, the AI agent platform used company-wide. 450+ agents shipped, and building one takes 10 minutes instead of 2 to 3 days. <br><sub>Go, Python, React</sub>
+- **Dineout partner dashboard**, with live bookings and walk-ins. Adoption went from under 2% to 35% during a campaign of 50K bookings, and support chat groups fell from 500+ to under 20. <br><sub>Kafka, DynamoDB, OpenSearch, React</sub>
+- **Booking concurrency.** Two writers could claim the same booking at once. Optimistic locking closed the race across 1,500+ transactions.
 
-Libraries: Matplotlib, OpenAI, LLAMA, Pydantic, Pyannote, Scarpy, BeautifulSoup, Transformers, Jinja2, LLama Index, LangChain, LangGraph
+## What I make
 
-Frameworks & libraries: [![My Skills](https://skillicons.dev/icons?i=dotnet,nodejs,react,nextjs,fastapi)](https://skillicons.dev)
+Plugins for [bb](https://getbb.app), an IDE for coding agents. Click a picture to try the plugin in your browser.
 
-Databases: [![My Skills](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://muhammad-ahsan-dev.vercel.app/products/bb-dashboards"><img src="assets/bb-dashboards.jpg" alt="A dashboard of agent runs, spend and token use"></a>
+      <br><b><a href="https://github.com/ahsan7162/bb-plugin-dashboards">bb Dashboards</a></b>
+      <br>Ask an agent for a dashboard and keep it. It refreshes its own data.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://muhammad-ahsan-dev.vercel.app/products/markwright"><img src="assets/markwright.jpg" alt="A Markdown launch plan open as a formatted page"></a>
+      <br><b><a href="https://github.com/ahsan7162/markwright">Markwright</a></b>
+      <br>Edit Markdown, sheets, Word files and slides beside your agent, and undo what it changed.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://muhammad-ahsan-dev.vercel.app/products/openui-live-replies"><img src="assets/openui-live-replies.jpg" alt="An agent's reply as a decision table with adjustable weights"></a>
+      <br><b><a href="https://github.com/ahsan7162/bb-plugin-openui">OpenUI Live Replies</a></b>
+      <br>Agents answer with charts, plans and forms you can click.
+    </td>
+    <td valign="top">
+      <a href="https://muhammad-ahsan-dev.vercel.app/products/pr-dashboard"><img src="assets/pr-dashboard.jpg" alt="Open pull requests with their checks, reviews and comments"></a>
+      <br><b><a href="https://github.com/ahsan7162/bb-github-pr-dashboard">PR Dashboard</a></b>
+      <br>See why each of your pull requests isn't merged yet.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="https://muhammad-ahsan-dev.vercel.app/products/jira-board"><img src="assets/jira-board.jpg" alt="Jira tickets grouped by status"></a>
+      <br><b><a href="https://github.com/ahsan7162/bb-plugin-my-jira">Jira Board</a></b>
+      <br>Every ticket assigned to you in one list, worked from the keyboard.
+    </td>
+    <td valign="top">
+      <a href="https://muhammad-ahsan-dev.vercel.app/products/usage-explorer"><img src="assets/usage-explorer.jpg" alt="AI coding cost and plan limits for the week"></a>
+      <br><b><a href="https://github.com/ahsan7162/bb-plugin-claude-usage">Usage Explorer</a></b>
+      <br>What your AI coding costs by session, day and model.
+    </td>
+  </tr>
+</table>
 
-Version Control: ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white)
+Also: [Threads Manager](https://github.com/ahsan7162/bb-plugin-threads-manager), a sidebar that shows what every agent thread is doing, and [the source of my F1-themed portfolio](https://github.com/ahsan7162/portfolio-f1).
 
-## Currently Learning
+## 2026, both accounts
 
-I am currently focused on learning how to design large-scale backend systems, delving into the principles of scalable architecture, distributed computing, and robust data management. At the same time, I am deeply exploring the world of large language models (LLMs), studying their underlying technologies, training methodologies, and practical applications in real-world scenarios. My goal is to build a strong foundation in both backend system design and advanced AI models to create innovative and efficient solutions.
+<img src="assets/season.svg" width="100%" alt="Contribution calendar for 2026, combining my work and personal accounts">
 
-## Contact Me On :iphone:
+3,506 contributions as of 30 December: 2,001 on [my Careem account](https://github.com/MuhammadAhsan-Careem) and 1,505 on this one. GitHub can't combine two accounts, so [a small script](season.mjs) draws them together.
 
-<h3> :telephone_receiver: +923110237524 </h3>
-<h3> :email: imranahsan716@gmail.com </h3>
+## Before Careem
 
-## My Github Stats
-![Ahsan's GitHub stats](https://github-readme-stats.vercel.app/api?username=ahsan7162&show_icons=true&theme=radical)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ahsan7162&show_icons=true&theme=radical&layout=compact&langs_count=10)](https://github.com/ahsan7162)
-
-<!--
-**ahsan7162/ahsan7162** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Xtel**, 2025. Cut document loads from 250 s to 30 s and field checks from 30 s to 100 ms. <br><sub>.NET Core, Azure SQL, React</sub>
+- **Astera**, 2022 to 2024. Built one API over four LLM providers, an enterprise data catalog and an ETL workflow marketplace. <br><sub>FastAPI, LangChain, .NET, React</sub>
+- **Alibaba Cloud Global Challenge**, 2021. Third of 2,520 teams, with a weather-forecasting solution.
